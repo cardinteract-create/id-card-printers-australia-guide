@@ -1,0 +1,14 @@
+Area,Requirement,Priority,Owner,Evidence or response,Status
+Use case,Confirm all authorised card applications,Must have,Programme owner,,Not started
+Volume,Record annual quantity and peak batch deadline,Must have,Operations,,Not started
+Technology,Compare sample direct-to-card and retransfer output,Must have,Procurement,,Not started
+Sides,Specify simplex or automatic duplex,Must have,Programme owner,,Not started
+Media,Verify material thickness and intended card stock,Must have,Supplier,,Not started
+Consumables,Confirm ribbon film laminate and cleaning SKUs,Must have,Supplier,,Not started
+Software,Confirm OS drivers edition and licence terms,Must have,IT,,Not started
+Integration,Validate approved credential system compatibility,If required,IT and authorised administrator,,Not started
+Privacy,Approve personal data handling and retention process,Must have,Privacy owner,,Not started
+Support,Confirm warranty conditions support and servicing,Must have,Procurement,,Not started
+Budget,Obtain itemised quote with GST and delivery,Must have,Procurement,,Not started
+Pilot,Test output and software with fictional records,Must have,Operations,,Not started
+Training,Arrange operator and backup operator training,Must have,Operations,,Not started

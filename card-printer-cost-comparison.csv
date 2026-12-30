@@ -1,0 +1,16 @@
+Cost or quantity,Unit,Illustrative example,Quote A,Quote B,Notes
+Printer and initial setup,AUD,2000,,,Use consistent GST treatment
+Planned operating life,Years,5,,,Planning allocation only
+Successfully issued cards per year,Cards,1000,,,Include replacements where appropriate
+Additional unsuccessful attempts,Cards,50,,,Extra attempts beyond successful cards
+Total card printing attempts,Cards,1050,,,Successful cards plus unsuccessful attempts
+Blank card cost per attempt,AUD,0.25,,,Check stock compatibility
+Ribbon cost per attempt,AUD,0.50,,,Compatible ribbon price divided by usable yield
+Film or laminate per attempt,AUD,0,,,If required
+Annual cleaning and servicing,AUD,150,,,Include planned maintenance
+Annual software costs,AUD,100,,,Recurring licences
+Annual operator labour,AUD,250,,,Staff time for whole issuance workflow
+Annual equipment allocation,AUD,400,,,Initial setup divided by planned years
+Annual consumables,AUD,787.50,,,Total attempts multiplied by consumable cost per attempt
+Annual equivalent total,AUD,1687.50,,,Sum annual equipment consumables servicing software and labour
+Cost per successfully issued card,AUD,1.69,,,Annual equivalent total divided by successful card count
